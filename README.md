@@ -1,6 +1,6 @@
  👋 Hi, I'm Kidest Mohammed
 
-### Full-Stack Web Developer | React | Laravel | PHP | MySQL
+Full-Stack Web Developer | React | Laravel | PHP | MySQL
 
 I'm a Full-Stack Web Developer with a Bachelor's and Master's degree in Software Engineering, specializing in building modern, responsive, and reliable web applications from frontend to backend.
 
@@ -17,16 +17,17 @@ I'm passionate about developing functional, user-friendly, and scalable applicat
 - **Version Control:** Git & GitHub
 - **Maintenance:** Bug Fixing and Performance Optimization
 
- 🚀 Projects & Development Experience
+  💼 Professional Experience
 
-- Garage Management Systems
-- Gym Management Systems
-- Business Websites
-- Full-Stack Web Applications
-- Admin Dashboards
-- Custom Laravel Applications
-- React Frontend Applications
-- REST API Integrations
+Freelance Full-Stack Web Developer with experience developing responsive websites, business management systems, admin dashboards, and database-driven web applications.
+
+ 🔥 Featured Projects
+
+- 🚗 **Garage Management System** — Full-stack business management application.
+- 🏋️ **Gym Management System** — Gym operations and membership management application.
+- 🌐 **Personal Portfolio Website** — Professional portfolio showcasing my skills and projects.
+- 💄 **Beauty Product Website** — Responsive product showcase website.
+- ☕ **Coffee Shop Website** — Modern and responsive business website.
 
  🎓 Education
 
@@ -40,6 +41,28 @@ I'm passionate about developing functional, user-friendly, and scalable applicat
 - Continuously learning and improving my technical skills.
 - Committed to building practical solutions to real-world problems.
 - Open to freelance projects, remote job opportunities, and professional collaborations.
+
+ 🎯 Professional Interests
+
+- Full-Stack Web Development
+- Frontend Development
+- Backend Development
+- REST API Development and Integration
+- Database Design
+- Business Management Systems
+- SaaS Application Development
+
+ 💼 Open to Opportunities
+
+I am currently open to:
+
+- Remote Full-Stack Developer positions
+- Frontend Developer positions
+- PHP and Laravel Developer positions
+- Freelance web development projects
+- Professional collaborations
+
+🌍 Available for international remote opportunities.
 
  🤝 Let's Connect
 
